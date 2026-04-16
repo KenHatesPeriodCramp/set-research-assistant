@@ -1,0 +1,167 @@
+{
+  "sectors": {
+    "AGRI": {
+      "name": "Agricultural Business",
+      "group": ".AGRO",
+      "key_indicator": "TSR20 rubber, Thai hog/chicken farm-gate, corn & soymeal (CBOT), USD/THB",
+      "tickers": ["GFPT", "TU", "STA", "ASIAN", "NER", "UVAN", "SMO", "VPO", "UPOIC", "TEGH", "TFM", "LEE", "TRUBB", "PCE"]
+    },
+    "FOOD": {
+      "name": "Food & Beverages",
+      "group": ".AGRO",
+      "key_indicator": "ICE #11 sugar, PET resin Asia, Aluminum LME, palm oil",
+      "tickers": ["CPF", "MINT", "CBG", "OSP", "BTG", "TFMAMA", "NSL", "SAPPE", "M", "ERW", "CENTEL", "KSL", "KTIS", "TFG", "ICHI", "SAUCE", "SNP", "ZEN", "FM", "MALEE", "AAI", "DUSIT", "SHR", "TIPCO"]
+    },
+    "FASHION": {
+      "name": "Fashion & Apparel",
+      "group": ".CONSUMP",
+      "key_indicator": "Cotton prices, consumer confidence",
+      "tickers": ["SABINA", "AURA", "WACOAL", "TR", "SUC", "TTI", "PG", "PDJ", "PAF", "WFX", "NC"]
+    },
+    "HOME": {
+      "name": "Home & Office",
+      "group": ".CONSUMP",
+      "key_indicator": "Housing starts, property transfers",
+      "tickers": ["KYE", "MODERN", "FTI", "TCMC", "DTCI", "FANCY", "ROCK", "AJA", "SIAM", "OGC"]
+    },
+    "PERSON": {
+      "name": "Personal Care & Medical Supplies",
+      "group": ".CONSUMP",
+      "key_indicator": "Latex/nitrile ASPs, FDA/EU approvals",
+      "tickers": ["STGT", "NEO", "TOG", "TNR", "IP", "KISS", "DDD", "BLC", "TMAN", "NAM", "APCO", "NV"]
+    },
+    "BANK": {
+      "name": "Banks",
+      "group": ".FINCIAL",
+      "key_indicator": "BOT policy rate, loan growth, NPL ratio, TH yield curve shape",
+      "tickers": ["BBL", "KBANK", "SCB", "KTB", "BAY", "TTB", "TISCO", "KKP", "LHFG", "TCAP"]
+    },
+    "FIN": {
+      "name": "Capital & Securities",
+      "group": ".FINCIAL",
+      "key_indicator": "Policy rate, SET ADTV, consumer confidence",
+      "tickers": ["MTC", "SAWAD", "TIDLOR", "JMT", "TNL", "THANI", "MICRO", "SAK", "SCAP", "SGC", "XPG", "MFC", "KTC"]
+    },
+    "INSUR": {
+      "name": "Insurance & Life",
+      "group": ".FINCIAL",
+      "key_indicator": "TH 10Y yield, combined ratio",
+      "tickers": ["TLI", "BLA", "TIPH", "BKIH", "AYUD", "TQM", "THRE", "MTI", "TVH", "NKI", "TGH"]
+    },
+    "AUTO": {
+      "name": "Automotive",
+      "group": ".INDUS",
+      "key_indicator": "TH vehicle production, Global auto PMI, EV BOI approvals, USD/THB",
+      "tickers": ["STANLY", "AH", "SAT", "PCSGH", "NEX", "IRC", "TRU", "IHL", "TKT", "SPG", "GYT", "TSC"]
+    },
+    "IMM": {
+      "name": "Industrial Materials & Machinery",
+      "group": ".INDUS",
+      "key_indicator": "BOI private capex approvals, TH Mfg PMI, government budget disbursement",
+      "tickers": ["PSP", "SNC", "ASEFA", "QTC", "HTECH", "PCC", "SELIC", "FMT", "CTW", "FTE", "AKR", "ALLA"]
+    },
+    "PAPER": {
+      "name": "Paper & Printing",
+      "group": ".INDUS",
+      "key_indicator": "OCC prices, NBSK pulp",
+      "tickers": ["UTP"]
+    },
+    "PETRO": {
+      "name": "Petrochemicals",
+      "group": ".INDUS",
+      "key_indicator": "Naphtha Japan, Asia PX-Naphtha spread, PET spread, ethylene-naphtha spread",
+      "tickers": ["PTTGC", "IVL", "GGC", "GC", "BCT", "CMAN", "UAC", "PMTA", "PATO", "NFC", "SUTHA", "TPA"]
+    },
+    "PKG": {
+      "name": "Packaging",
+      "group": ".INDUS",
+      "key_indicator": "ICIS PET Asia, PP CFR SEA, fuel cost",
+      "tickers": ["SCGP", "PTL", "BGC", "SMPC", "ALUCON", "SITHAI", "SFLEX", "TPAC", "TPBI", "TMD", "AJ"]
+    },
+    "STEEL": {
+      "name": "Iron & Metal",
+      "group": ".INDUS",
+      "key_indicator": "China HRC price, scrap-HRC spread",
+      "tickers": ["TSTH", "LHK", "TMT", "MCS", "SMIT", "SSSC", "INOX", "MILL", "PAP", "BSBM", "TGPRO", "AMC"]
+    },
+    "CONMAT": {
+      "name": "Construction Materials",
+      "group": ".PROPCON",
+      "key_indicator": "API2/NEWC coal futures, TH construction index",
+      "tickers": ["SCC", "SCCC", "TOA", "TASCO", "SCGD", "DCC", "TPIPL", "DRT", "VNG", "SKN", "SCP", "STECH"]
+    },
+    "CONS": {
+      "name": "Construction Contracting",
+      "group": ".PROPCON",
+      "key_indicator": "Govt budget disbursement, mega-project awards, HRC China",
+      "tickers": ["CK", "STECON", "ITD", "STPI", "UNIQ", "SYNTEC", "PYLON", "SEAFCO", "TEAMG", "DEMCO", "SRICHA", "JR", "BJCHI"]
+    },
+    "PF_REITS": {
+      "name": "Property Funds & REITs",
+      "group": ".PROPCON",
+      "key_indicator": "TH 10Y yield, occupancy rate",
+      "tickers": ["CPNREIT", "WHART", "FTREIT", "IMPACT", "AIMIRT", "PROSPECT", "LHHOETL", "BOFFICE", "ALLY", "DREIT", "GVREIT", "AMATAR"]
+    },
+    "PROP": {
+      "name": "Real Estate Development",
+      "group": ".PROPCON",
+      "key_indicator": "Mortgage rate proxy, LTV policy, CCI, BOI FDI approvals, THB/CNY",
+      "tickers": ["CPN", "LH", "AWC", "WHA", "AMATA", "SPALI", "AP", "PSH", "QH", "SC", "SIRI", "ORI", "NOBLE", "ROJNA", "MBK", "SENA", "SA", "NVD", "LPN", "MJD", "ANAN"]
+    },
+    "ENERGY": {
+      "name": "Energy & Utilities",
+      "group": ".RESOURC",
+      "key_indicator": "Brent crude, Singapore GRM, Ft tariff, pool gas price, NEWC thermal coal",
+      "tickers": ["PTT", "PTTEP", "GULF", "GPSC", "EGCO", "RATCH", "OR", "BANPU", "TOP", "BCP", "BGRIM", "BCPG", "EA", "CKP", "IRPC", "SPRC", "TTW", "WHAUP", "PTG", "GUNKUL", "SPCG", "SSP", "LANNA", "SUPER", "BBGI"]
+    },
+    "COMM": {
+      "name": "Commerce",
+      "group": ".SERVICE",
+      "key_indicator": "TH Consumer Confidence (CCI), real wages, tourist arrivals",
+      "tickers": ["CPALL", "CRC", "BJC", "HMPRO", "COM7", "DOHOME", "GLOBAL", "MEGA", "SPC", "MC", "MOSHI", "ICC", "CPW", "CPAXT", "BEAUTY"]
+    },
+    "HELTH": {
+      "name": "Medical / Hospitals",
+      "group": ".SERVICE",
+      "key_indicator": "AOT int'l arrivals, GCC FX (AED/OMR vs THB), airline capacity",
+      "tickers": ["BDMS", "BH", "BCH", "RAM", "THG", "PR9", "CHG", "VIBHA", "RJH", "LPH", "EKH", "SKR", "PRINCE", "KDH", "NEW"]
+    },
+    "MEDIA": {
+      "name": "Media & Publications",
+      "group": ".SERVICE",
+      "key_indicator": "TH AdEx index, tourist arrivals (for transit/OOH)",
+      "tickers": ["VGI", "PLANB", "BEC", "MAJOR", "ONEE", "WORK", "MONO", "GRAMMY", "MCOT", "PRAKIT"]
+    },
+    "PROF": {
+      "name": "Special Services",
+      "group": ".SERVICE",
+      "key_indicator": "Enrollment trends, industrial production (waste)",
+      "tickers": ["SISB", "PRTR", "BWG", "SO", "GENCO"]
+    },
+    "TOURISM": {
+      "name": "Tourism & Recreation",
+      "group": ".SERVICE",
+      "key_indicator": "AOT international arrivals, ADR surveys",
+      "tickers": ["CENTEL", "ERW", "DUSIT", "SHR", "SHANG", "OHTL", "SPA", "VRANDA", "ASIA", "BEYOND"]
+    },
+    "TRANS": {
+      "name": "Transport & Logistics",
+      "group": ".SERVICE",
+      "key_indicator": "BDI/BSI/BHSI (PSL), SCFI/HARPEX (RCL), BDTI/BCTI (PRM), AOT arrivals, bunker VLSFO",
+      "tickers": ["AOT", "BEM", "BTS", "RCL", "PSL", "TFFIF", "PRM", "DMT", "WICE", "TTA", "III", "NYT", "SJWD", "KEX", "SAV", "PORT"]
+    },
+    "ETRON": {
+      "name": "Electronic Parts",
+      "group": ".TECH",
+      "key_indicator": "SEMI book-to-bill, DRAM/NAND spot, Global Electronics PMI, USD/THB",
+      "tickers": ["DELTA", "HANA", "KCE", "SVI", "SMT", "CCET", "METCO", "TEAM"]
+    },
+    "ICT": {
+      "name": "Info & Communication Tech",
+      "group": ".TECH",
+      "key_indicator": "ARPU trend, net adds, TH 10Y yield (for DIF)",
+      "tickers": ["ADVANC", "TRUE", "DIF", "THCOM", "JMART", "SYNNEX", "JTS", "SKY", "SIS", "DITTO", "AIT", "FORTH", "SAMART", "MFEC"]
+    }
+  },
+  "holdings": ["UVAN", "SMO", "NER", "BTG", "CBG", "SAPPE", "FM", "KTC", "BDMS", "SKR", "BEC", "PSL", "RCL", "KCE"]
+}

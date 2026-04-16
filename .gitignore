@@ -1,0 +1,26 @@
+# Secrets
+.env
+
+# Database (local cache — regenerated on first run)
+data/set_data.db
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/
+
+# IDE
+.idea/
+.vscode/

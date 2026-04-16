@@ -1,0 +1,78 @@
+{
+  "lookback_days": 14,
+  "universe": "SET",
+  "factors": {
+    "technical": {
+      "volume_spike": {
+        "enabled": true,
+        "multiplier": 2.0,
+        "avg_period_days": 20
+      },
+      "price_breakout": {
+        "enabled": true,
+        "type": "52w_high",
+        "threshold_pct": 2.0
+      },
+      "ma_crossover": {
+        "enabled": false,
+        "fast": 20,
+        "slow": 50
+      },
+      "macd": {
+        "enabled": false
+      },
+      "bollinger_squeeze": {
+        "enabled": false
+      }
+    },
+    "fundamental": {
+      "pe_ratio": {
+        "enabled": true,
+        "max": 15.0
+      },
+      "pbv_ratio": {
+        "enabled": false,
+        "max": 1.5
+      },
+      "dividend_yield": {
+        "enabled": false,
+        "min_pct": 3.0
+      },
+      "market_cap": {
+        "enabled": false,
+        "tier": "all"
+      },
+      "sector_filter": {
+        "enabled": false,
+        "sectors": []
+      }
+    },
+    "ai_news": {
+      "sentiment_filter": {
+        "enabled": true,
+        "mode": "bullish_only"
+      },
+      "material_announcements": {
+        "enabled": true
+      },
+      "insider_activity": {
+        "enabled": false
+      },
+      "earnings_surprise": {
+        "enabled": true
+      }
+    }
+  },
+  "output": {
+    "min_factors_matched": 2,
+    "max_results": 20,
+    "telegram": {
+      "enabled": true,
+      "morning_alert_time": "08:00",
+      "instant_news_alerts": true
+    },
+    "dashboard": {
+      "port": 8501
+    }
+  }
+}
